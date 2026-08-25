@@ -1,5 +1,3 @@
-# MSG Wiki
-
 Welcome to the **MSG** Wiki.
 
 **MSG** is a Minecraft mod that allows players to create custom brewing recipes through datapacks.</br>The mod is currently focused on brewing recipe customization, with more features planned for future updates.
