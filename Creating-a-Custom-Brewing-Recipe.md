@@ -1,4 +1,3 @@
-# Creating a Custom Brewing Recipe
 >Custom brewing recipes can be added through a datapack.
 ---
 ## Recipe Format
