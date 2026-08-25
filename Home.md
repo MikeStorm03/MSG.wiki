@@ -20,7 +20,7 @@ Create your own brewing recipes using standard Minecraft datapacks. Recipes can 
 ---
 ## Getting Started
 New to the mod? Start here:
-- **[Creating Custom Brewing Recipes]()** — Learn how to create and configure custom brewing recipes.
+- **[Creating Custom Brewing Recipes](https://github.com/MikeStorm03/MSG/wiki/Creating-a-Custom-Brewing-Recipe)** — Learn how to create and configure custom brewing recipes.
 ---
 ## Planned Features
 More features and documentation will be added as the mod develops.
