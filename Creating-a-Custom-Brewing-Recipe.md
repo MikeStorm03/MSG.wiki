@@ -5,7 +5,7 @@ A basic brewing recipe looks like this:
 ```json
 {
     "type": "msg:brewing",
-    "ingredient": [
+    "reagent": [
         {
             "id": "minecraft:rotten_flesh",
             "components": {},
@@ -16,7 +16,7 @@ A basic brewing recipe looks like this:
         "id": "minecraft:bowl",
         "components": {}
     },
-    "result": {
+    "output": {
         "id": "minecraft:zombie_head",
         "components": {},
         "count": 1
@@ -26,12 +26,14 @@ A basic brewing recipe looks like this:
 ---
 ## Recipe Properties
 
+**Note**: For version 0.1.0, `reagent` was named `ingredient` and `output` was named `result` instead.
+
 | Property     | Type       | Required | Description                                |
 | ------------ | ---------- | :------: | ------------------------------------------ |
 | `type`       | String     |    Yes   | Must be `msg:brewing`.                     |
-| `ingredient` | Item Array |    Yes   | The items required as brewing ingredients. |
+| `reagent` | Item Array |    Yes   | The items required as brewing ingredients. |
 | `input`      | Item       |    Yes   | The item used as the base for the recipe.  |
-| `result`     | Item       |    Yes   | The item produced by the recipe.           |
+| `output`     | Item       |    Yes   | The item produced by the recipe.           |
 
 ## Item Properties
 
@@ -58,7 +60,7 @@ The `input` item supports:
 ```json
 {
     "type": "msg:brewing",
-    "ingredient": [
+    "reagent": [
         {
             "id": "minecraft:rotten_flesh"
         }
@@ -66,7 +68,7 @@ The `input` item supports:
     "input": {
         "id": "minecraft:bowl"
     },
-    "result": {
+    "output": {
         "id": "minecraft:zombie_head"
     }
 }
@@ -77,7 +79,7 @@ The `ingredient` property is an array, allowing multiple ingredients to be speci
 ```json
 {
     "type": "msg:brewing",
-    "ingredient": [
+    "reagent": [
         {
             "id": "minecraft:rotten_flesh",
             "count": 1
@@ -90,7 +92,7 @@ The `ingredient` property is an array, allowing multiple ingredients to be speci
     "input": {
         "id": "minecraft:bowl"
     },
-    "result": {
+    "output": {
         "id": "minecraft:zombie_head"
     }
 }
