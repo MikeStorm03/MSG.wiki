@@ -1,5 +1,3 @@
-# Disabling Hardcoded Recipes
-
 Although this mod allows players to add custom brewing recipes through datapacks, almost every brewing recipes are hardcoded directly into the game or by other mods. Unlike datapack recipes, hardcoded recipes cannot be overridden or removed through the standard datapack system.
 
 This feature provides a way to disable those hardcoded recipes without modifying the original mod or using custom code.
